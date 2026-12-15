@@ -6,6 +6,7 @@
 
 <br/>
 
+<a href="https://github.com/aquin-anil/aquin-anil/actions/workflows/snake.yml"><img src="https://github.com/aquin-anil/aquin-anil/actions/workflows/snake.yml/badge.svg" alt="Contribution snake workflow"/></a>
 <a href="https://github.com/aquin-anil"><img src="https://komarev.com/ghpvc/?username=aquin-anil&style=for-the-badge&color=991B1B&label=PROFILE+VIEWS" alt="Profile views"/></a>
 <a href="https://github.com/aquin-anil?tab=followers"><img src="https://img.shields.io/github/followers/aquin-anil?style=for-the-badge&color=7F1D1D&labelColor=100808&logo=github" alt="Followers"/></a>
 <a href="https://github.com/aquin-anil?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
